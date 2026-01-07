@@ -1,0 +1,6 @@
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/CMakeFiles/edit_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/CMakeFiles/rebuild_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/sub1/CMakeFiles/edit_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/sub1/CMakeFiles/rebuild_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/sub2/CMakeFiles/edit_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/2chapter/202cmake_cache/build/sub2/CMakeFiles/rebuild_cache.dir

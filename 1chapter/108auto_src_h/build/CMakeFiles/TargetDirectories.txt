@@ -1,0 +1,3 @@
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/1chapter/108auto_src_h/build/CMakeFiles/auto_src_h.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/1chapter/108auto_src_h/build/CMakeFiles/edit_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/1chapter/108auto_src_h/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/1chapter/105message_color/build/CMakeFiles/edit_cache.dir
+/home/plh/work/MyProject/c++/plh/cpp_plus/project/CMake/1chapter/105message_color/build/CMakeFiles/rebuild_cache.dir
